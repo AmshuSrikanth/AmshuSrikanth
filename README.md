@@ -1,4 +1,4 @@
-h1 align="center">Hi  I'm Amshu Srikanth </h1>
+<h1 align="center">Hi  I'm Amshu Srikanth </h1>
 
 <p align="center">
 Aspiring Python Developer | Data Analytics Learner | Future Cloud Engineer
