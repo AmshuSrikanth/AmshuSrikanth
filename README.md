@@ -3,7 +3,7 @@
 <p align="center">
 Aspiring Python Developer | Data Analytics Learner | Future Cloud Engineer
 </p>
-## About Me
+##About Me
 
 •⁠  ⁠ I have learned Python Programming
 •⁠  ⁠ Skilled in Data Analytics tools
