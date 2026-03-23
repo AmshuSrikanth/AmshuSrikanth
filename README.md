@@ -1,16 +1,44 @@
-## Hi there 👋
+h1 align="center">Hi 👋 I'm Deepthi</h1>
 
-<!--
-**AmshuSrikanth/AmshuSrikanth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Aspiring Python Developer | Data Analytics Learner | Future Cloud Engineer
+</p>
+## 👩‍💻 About Me
 
-Here are some ideas to get you started:
+•⁠  ⁠🎓 I have learned Python Programming
+•⁠  ⁠📊 Skilled in Data Analytics tools
+•⁠  ⁠☁️ Currently learning AWS Cloud
+•⁠  ⁠🐧 Exploring Linux environment
+•⁠  ⁠🌐 Learning Git & GitHub for version control
+•⁠  ⁠🚀 Interested in building industry standard projects
+•⁠  ⁠🔧 Currently developing a Weather Reporting Application API using Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills & Tools
+
+•⁠  ⁠Python 🐍
+•⁠  ⁠Data Analytics 📊
+•⁠  ⁠Git & GitHub 🌐
+•⁠  ⁠AWS (Learning) ☁️
+•⁠  ⁠Linux (Learning) 🐧
+•⁠  ⁠API Development 🔗
+
+---
+
+## 📌 Current Project
+
+### Weather Reporting Application API
+
+Building a Python-based API that
+
+•⁠  ⁠Fetches real-time weather data
+•⁠  ⁠Processes location-based reports
+•⁠  ⁠Displays structured weather insights
+•⁠  ⁠Uses GitHub version control best practices
+
+---
+
+## 🎯 Career Goal
+
+To become a Python Developer & Data Analytics Engineer and build scalable cloud-based applications.
